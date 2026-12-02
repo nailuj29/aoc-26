@@ -20,4 +20,4 @@ Total time: *00:05:11*
 === Part 2
 Ctrl+C, Ctrl+V, delete `reversed()`, run, submit. I love when I write reusable code.
 
-Total time: *00:05:41*
+Total time: *00:00:30*
