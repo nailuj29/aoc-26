@@ -1,0 +1,11 @@
+#set page(paper: "us-letter")
+#show raw.line: it => [#if it.count > 1 {[(#it.number) ]}#it]
+#show link: underline
+#show link: set text(blue)
+
+= Advent of Code 2026
+#outline(title: [Jump to problem])
+
+#pagebreak()
+
+#include "day01.typ"
