@@ -13,3 +13,11 @@
 #pagebreak()
 
 #include "day02.typ"
+
+#pagebreak()
+
+#include "day03.typ"
+
+#pagebreak()
+
+#include "day04.typ"
