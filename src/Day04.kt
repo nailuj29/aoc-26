@@ -1,56 +1,20 @@
 fun main() {
     fun findSmallestPattern(barcode: String): Long {
-        val rIndices = mutableListOf<Int>()
-        val oIndices = mutableListOf<Int>()
-        val yIndices = mutableListOf<Int>()
-        val gIndices = mutableListOf<Int>()
-        val bIndices = mutableListOf<Int>()
-        val vIndices = mutableListOf<Int>()
+        val colors = "roygbv"
+        val indices = colors.map { it to mutableListOf<Int>() }.toMap()
 
         for (i in barcode.indices) {
-            when (barcode[i]) {
-                'r' -> rIndices.add(i + 1)
-                'o' -> oIndices.add(i + 1)
-                'y' -> yIndices.add(i + 1)
-                'g' -> gIndices.add(i + 1)
-                'b' -> bIndices.add(i + 1)
-                'v' -> vIndices.add(i + 1)
-            }
+            indices[barcode[i]]?.add(i + 1)
         }
 
         for (i in barcode.indices) {
-            val rPositions = rIndices.map { it % (i + 1) }.toSet()
-            val oPositions = oIndices.map { it % (i + 1) }.toSet()
-            val yPositions = yIndices.map { it % (i + 1) }.toSet()
-            val gPositions = gIndices.map { it % (i + 1) }.toSet()
-            val bPositions = bIndices.map { it % (i + 1) }.toSet()
-            val vPositions = vIndices.map { it % (i + 1) }.toSet()
+            val positions = colors.map { it to indices[it]!!.map { idx -> idx % (i + 1) }.toSet() }.toMap()
 
             var targetCount = 0
             val set = mutableSetOf<Int>()
-            if (barcode.contains("r")) {
-                targetCount += rPositions.size
-                set.addAll(rPositions)
-            }
-            if (barcode.contains("o")) {
-                targetCount += oPositions.size
-                set.addAll(oPositions)
-            }
-            if (barcode.contains("y")) {
-                targetCount += yPositions.size
-                set.addAll(yPositions)
-            }
-            if (barcode.contains("g")) {
-                targetCount += gPositions.size
-                set.addAll(gPositions)
-            }
-            if (barcode.contains("b")) {
-                targetCount += bPositions.size
-                set.addAll(bPositions)
-            }
-            if (barcode.contains("v")) {
-                targetCount += vPositions.size
-                set.addAll(vPositions)
+            for (c in colors) {
+                targetCount += positions[c]!!.size
+                set.addAll(positions[c]!!)
             }
 
             if (set.size == targetCount) {
