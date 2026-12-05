@@ -21,3 +21,7 @@
 #pagebreak()
 
 #include "day04.typ"
+
+#pagebreak()
+
+#include "day05.typ"
