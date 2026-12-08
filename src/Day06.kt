@@ -31,31 +31,6 @@ fun main() {
     }
 
     fun part2(input: List<String>): Pair<Int, Int> {
-        fun flipVertical(grid: List<List<Int>>): List<List<Int>> {
-            return grid.reversed()
-        }
-
-        fun flipHorizontal(grid: List<List<Int>>): List<List<Int>> {
-            return grid.map { it.reversed() }
-        }
-
-        fun rotate90(grid: List<List<Int>>): List<List<Int>> {
-            val transposed = mutableListOf<MutableList<Int>>()
-
-            for (row in grid) {
-                val newRow = MutableList(row.size) { -1 }
-                transposed.add(newRow)
-            }
-
-            for (i in grid.indices) {
-                for (j in grid.indices) {
-                    transposed[j][i] = grid[i][j]
-                }
-            }
-
-            return flipHorizontal(transposed)
-        }
-
         val isTest = input.size < 100
 
         val neighbors = mutableMapOf<Int, MutableSet<Int>>()
@@ -79,10 +54,6 @@ fun main() {
         val targetPos3 = if (isTest) 12 to 20 else 56 to 35
 
         val gridSize = if (isTest) 3 else 41
-        val grid = mutableListOf<MutableList<Int>>()
-        for (i in 0..<gridSize) {
-            grid.add(MutableList(gridSize) { -1 })
-        }
 
         var coords = mutableMapOf(topLeft to (0 to 0))
         while (coords.size != gridSize * gridSize) {
