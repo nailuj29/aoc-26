@@ -33,4 +33,4 @@ for (row in input.indices) {
 ```
 Yes, the code does run as slow as it looks. The `try`-`catch` block is a technique I use to avoid tediously checking if I am in bounds. If the array access gives an error at any time, it throws an exception which I can just ignore (the `if` statement would not have executed anyway in this case).
 
-Total time: *00:14:21*
+Delta time: *00:14:21*

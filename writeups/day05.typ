@@ -20,4 +20,4 @@ fun findAllNumbers(buttons: List<Button>, num: Long) {
 
 The answer to both parts after running this function (there is an overloaded equivalent with a max depth for part 1) is `found.sum()`. Other than that, the main interesting part of my code is the `Button` class, which has a derived class for every type of button, each implementing a `pressInternal` method. This method is called by the implmementation of `Button.press()`, and checked with a global `cap` variable to handle the digit cap for part 2.
 
-Total time: *00:05:00*
+Delta time: *00:05:00*

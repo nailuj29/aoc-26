@@ -19,6 +19,5 @@ Strangely, the operations I created (flip across x-axis, y-axis, and transpose) 
 
 As a side note, when playing around in the debugger to make sure all my offsets (calculated for lights, `1`, `2`, and `3`) converged to the same value, I found this fun Easter Egg in my data, which others online seemed to share: #image("assets/image.png")
 
-
 // Part 2 sleepy time: 9:06:30
-Total time: *02:23:00*, adjusted for 9:06:30 spent away from computer sleeping
+Delta time: *02:23:00*, adjusted for 9:06:30 spent away from computer sleeping

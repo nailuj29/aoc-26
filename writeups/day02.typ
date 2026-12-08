@@ -33,4 +33,4 @@ while (counts.any { it.value > 0 }) {
 
 I keep a map of how many occurences of each color is remaining in the program, and loop through the colors in reverse order to identify which color will move the robot the furthest, starting with the color the robot is currently on. Again, this is definitely not optimal, sorting the program in `rvbgyo` order then running an identical algorithm to my part 1 solution would yield the same result.
 
-Total time: *00:13:55*
+Delta time: *00:13:55*

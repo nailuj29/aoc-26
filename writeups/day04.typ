@@ -22,4 +22,4 @@ Total time: *00:25:36*
 === Part 2
 I used the same exact code. It just worked. After solving it, I refactored it into one helper function for both parts.
 
-Total time: *00:03:24*
+Delta time: *00:03:24*

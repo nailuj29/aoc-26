@@ -30,5 +30,6 @@ tailrec fun charAtIndex(seed: String, idx: Long): Char {
 ```
 
 I spent multiple hours debugging this, not including having to sleep and attend a lecture. Turns out, zero-based indices are not equivalent to one-based indices. $i - l$ is the index into the expanded portion of the string for the most recent step, so subtracting it (and 1) from $n$ has the effect of "reversing" it.
+
 // Part 2 Sleep+lecture time: 11:20:13
-Total time: *02:06:51*
+Delta time: *02:06:51*, adjusted for 11:20:13 spent away from computer
